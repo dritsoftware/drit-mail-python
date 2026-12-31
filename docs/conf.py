@@ -18,7 +18,7 @@ html_title = f"{project} {release}"
 html_baseurl = "https://www.dritsoftware.com/docs/pymail/"
 sitemap_url_scheme = "{link}"
 html_theme_options = {
-    "source_repository": "https://github.com/dritsoftware/DRIT.Mail.Python/",
+    "source_repository": "https://github.com/dritsoftware/drit-mail-python/",
     "source_branch": "main",
     "source_directory": "docs/",
 }

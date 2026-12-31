@@ -34,9 +34,9 @@ dependencies = [
 Homepage = "https://www.dritsoftware.com/docs/pymail/"
 Documentation = "https://www.dritsoftware.com/docs/pymail/"
 "API reference" = "https://www.dritsoftware.com/docs/pymail/api/index.html"
-Repository = "https://github.com/dritsoftware/DRIT.Mail.Python"
-Issues = "https://github.com/dritsoftware/DRIT.Mail.Python/issues"
-Changelog = "https://github.com/dritsoftware/DRIT.Mail.Python/blob/main/CHANGELOG.md"
+Repository = "https://github.com/dritsoftware/drit-mail-python"
+Issues = "https://github.com/dritsoftware/drit-mail-python/issues"
+Changelog = "https://github.com/dritsoftware/drit-mail-python/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [

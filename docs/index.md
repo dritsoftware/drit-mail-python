@@ -11,6 +11,6 @@ examples/index
 limitations
 ```
 
-The source code and the issue tracker are on [GitHub](https://github.com/dritsoftware/DRIT.Mail.Python). Other libraries
+The source code and the issue tracker are on [GitHub](https://github.com/dritsoftware/drit-mail-python). Other libraries
 from DR-IT are listed in the [documentation hub](https://www.dritsoftware.com/docs/index.html); the .NET version of this
 library is [DRIT.Mail](https://www.dritsoftware.com/drit-mail/).
