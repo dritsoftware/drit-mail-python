@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drit-mail"
+dynamic = ["version"]
+description = "Read, write and convert MSG, PST, EML, mbox, TNEF, iCalendar and vCard, and send and receive mail"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "THIRD-PARTY-NOTICES.md"]
+authors = [{ name = "DR-IT Ltd." }]
+keywords = ["msg", "pst", "eml", "mime", "outlook", "mapi", "tnef", "mbox", "smime", "dkim", "imap", "smtp", "pop3", "icalendar", "vcard"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Typing :: Typed",
+  "Topic :: Communications :: Email",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "cryptography>=50",
+  "tzdata; sys_platform == 'win32'",  # Windows has no time zone database of its own
+]
+
+[project.urls]
+Homepage = "https://www.dritsoftware.com/docs/pymail/"
+Documentation = "https://www.dritsoftware.com/docs/pymail/"
+"API reference" = "https://www.dritsoftware.com/docs/pymail/api/index.html"
+Repository = "https://github.com/dritsoftware/DRIT.Mail.Python"
+Issues = "https://github.com/dritsoftware/DRIT.Mail.Python/issues"
+Changelog = "https://github.com/dritsoftware/DRIT.Mail.Python/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8", "mypy==2.4.0", "ruff==0.15.21", "build>=1.2", "twine>=5",
+  # independent implementations that the tests compare against
+  "dkimpy", "icalendar", "python-dateutil",
+]
+docs = ["sphinx>=9", "furo", "myst-parser", "sphinx-autoapi", "sphinx-sitemap"]
+
+[tool.hatch.version]
+path = "src/drit_mail/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/drit_mail"]
+
+# An allow-list: nothing else of the repository goes into the source distribution.
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "tests", "examples", "docs", "README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"
+packages = ["drit_mail"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# E501: the formatter wraps code; long strings and comments stay. UP031: "%" reads better for IMAP literals.
+ignore = ["E501", "UP031"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B018", "B905", "E731", "F811"]
