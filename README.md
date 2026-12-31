@@ -69,7 +69,7 @@ with SmtpClient("smtp.example.com", 587, ssl_mode=SslMode.STARTTLS, user="alice@
 - [S/MIME and DKIM](https://www.dritsoftware.com/docs/pymail/examples/sign-and-encrypt.html)
 - [Send mail](https://www.dritsoftware.com/docs/pymail/examples/send-mail.html)
 
-The same programs are in [examples/](https://github.com/dritsoftware/DRIT.Mail.Python/tree/main/examples).
+The same programs are in [examples/](https://github.com/dritsoftware/drit-mail-python/tree/main/examples).
 
 ## Limitations
 
@@ -83,9 +83,9 @@ See [limitations](https://www.dritsoftware.com/docs/pymail/limitations.html) in 
 
 ## License
 
-[MIT](https://github.com/dritsoftware/DRIT.Mail.Python/blob/main/LICENSE). See also the
-[security policy](https://github.com/dritsoftware/DRIT.Mail.Python/blob/main/SECURITY.md) and
-[how to contribute](https://github.com/dritsoftware/DRIT.Mail.Python/blob/main/CONTRIBUTING.md).
+[MIT](https://github.com/dritsoftware/drit-mail-python/blob/main/LICENSE). See also the
+[security policy](https://github.com/dritsoftware/drit-mail-python/blob/main/SECURITY.md) and
+[how to contribute](https://github.com/dritsoftware/drit-mail-python/blob/main/CONTRIBUTING.md).
 
 DRIT.Mail is also available for .NET: [product page](https://www.dritsoftware.com/drit-mail/),
 [documentation](https://www.dritsoftware.com/docs/netmail/), [source](https://github.com/dritsoftware/DRIT.Mail).
